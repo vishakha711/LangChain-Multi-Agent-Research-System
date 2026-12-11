@@ -1,3 +1,4 @@
-from src.tools.tools import web_search,scrape_url
+from src.pipeline.pipeline import run_research_pipeline
 
-web_search("Latest news on AI research")
+topic = "The impact of AI on the future of work"
+run_research_pipeline(topic)
